@@ -1,0 +1,19 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+.venv/
+env/
+ENV/
+
+# App temporary files
+.hydroscan_icon.png
+*.csv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
